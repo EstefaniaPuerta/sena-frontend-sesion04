@@ -23,7 +23,7 @@ body{
     box-shadow: 5px 5px 5px rgb(180, 179, 179);
     transition: 0.5s;
 }
-.tarjeta:hover{
+.tarjeta1:hover{
     box-shadow: 5px 5px 5px rgb(180, 179, 179);
     transform: scale(1.02);
 }
