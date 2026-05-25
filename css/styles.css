@@ -14,7 +14,7 @@ body{
     font-family: var(--font-principal);
     background-color: var(--color-principal);
 }
-.tarjeta{
+.tarjeta1{
     background-color: rgb(255, 255, 255);
     width: 400px;
     height: 500px;
